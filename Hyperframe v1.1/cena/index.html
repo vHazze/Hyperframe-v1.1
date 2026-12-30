@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080,height=1920">
+<title>O fazendeiro e o emu</title>
+<script src="three.min.js"></script>
+<script src="gsap.min.js"></script>
+<style>
+@font-face{font-family:Archivo;src:url("ArchivoBlack-Regular.ttf")}
+*{box-sizing:border-box;margin:0}
+body,main{width:1080px;height:1920px;overflow:hidden;background:#78bbef}
+main{position:relative}
+canvas,#vinheta,#legenda,#reacao,#tronco{position:absolute}
+#vinheta{inset:0;background:radial-gradient(ellipse at center,transparent 48%,#3a152734)}
+#legenda,#reacao{width:100%;text-align:center;font:72px Archivo;color:white;paint-order:stroke; -webkit-text-stroke:20px #160e14;text-shadow:0 7px 0 #231a25}
+#legenda{top:1385px}
+#reacao{top:365px;font-size:100px}
+
+</style>
+</head>
+<body>
+<main data-composition-id="fazenda" data-width="1080" data-height="1920" data-start="0" data-duration="9" data-fps="30">
+<canvas id="campo" width="1080" height="1920"></canvas>
+<div id="vinheta"></div><div id="reacao"></div><div id="legenda"></div>
+<audio id="som" src="mix.wav" data-start="0" data-duration="9" data-track-index="1"></audio>
+</main>
+<script src="campo.js"></script>
+<script src="detalhes.js"></script><script src="paisagem.js"></script>
+<script src="oclusao.js"></script><script src="minerais.js"></script><script src="maos.js"></script><script src="horizonte.js"></script><script src="vale.js"></script><script src="rig.js"></script><script src="fazenda.js"></script><script src="atuacao.js"></script><script src="acabamento.js"></script><script src="interpretacao.js"></script><script src="curvatura.js"></script><script src="bracos.js"></script><script src="movimento.js"></script><script src="elenco.js"></script>
+<script>
+window.__timelines = window.__timelines || {};
+const movimento = {set tempo(s) { desenhar(s); }, get tempo() {return 0;}};
+const filme = gsap.timeline({paused:true});
+filme.to(movimento,{tempo:9,duration:9,ease:"none"},0);
+window.__timelines.fazenda=filme;
+desenhar(0);
+</script>
+</body></html>
+
+
+
+
+
+
+
