@@ -1,0 +1,4 @@
+O ensaio
+2 | azul | rir | feliz | meio | normal | - | Todo mundo pronto?
+2 | verde | rir | susto | meio | normal | ! | Faltou o fotógrafo!
+2 | emu | inclinar | auto | revelar | normal | ? | Eu?

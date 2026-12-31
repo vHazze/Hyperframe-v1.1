@@ -1,0 +1,7 @@
+[ator=Caio;local=biblioteca;acao=ler;expressao=orgulho;plano=entrada] Na biblioteca,
+[ator=Caio;acao=ler;expressao=neutra;plano=medio] Caio não deu um pio.
+[ator=Caio;acao=roncar;expressao=surpresa;plano=rosto] Já a barriga dele...
+[ator=Caio;acao=corar;expressao=vergonha;plano=rosto] Que vergonha!
+[ator=Lia;acao=oferecer;expressao=alegria;plano=medio] Lia deu um biscoito.
+[ator=Caio;acao=morder;expressao=alegria;plano=rosto] Só uma mordidinha...
+[ator=Lia;acao=encarar;expressao=bravo;plano=rosto] O biscoito levou bronca!

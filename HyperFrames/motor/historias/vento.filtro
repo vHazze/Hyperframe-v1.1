@@ -1,0 +1,7 @@
+[0:a]asplit=4[amb][pop][risos][fim];
+[amb]atrim=start=0.85:end=3.6,asetpts=PTS-STARTPTS,afade=t=in:d=0.15,afade=t=out:st=2.42:d=0.33,aloop=loop=5:size=132000,volume=0.41[fundo];
+[pop]atrim=start=0:end=1,asetpts=PTS-STARTPTS,afade=t=out:st=0.75:d=0.25,adelay=290:all=1[compra];
+[risos]atrim=start=4.85:end=7.28,asetpts=PTS-STARTPTS,afade=t=in:d=0.09,afade=t=out:st=2.15:d=0.28,adelay=6850:all=1[r];
+[fim]atrim=start=7.38,asetpts=PTS-STARTPTS,afade=t=in:d=0.09,adelay=12200:all=1[p];
+anoisesrc=color=pink:d=1.22:seed=31,highpass=f=230,lowpass=f=1950,volume=1.5,afade=t=in:d=0.3,afade=t=out:st=0.31:d=0.9,adelay=4260:all=1[v];
+[fundo][compra][r][p][v]amix=inputs=5:normalize=0,alimiter=limit=0.91,afade=t=out:st=13.22:d=0.28

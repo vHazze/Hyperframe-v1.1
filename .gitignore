@@ -1,0 +1,13 @@
+/HyperFrames/bin/
+/HyperFrames/node_modules/
+/HyperFrames/.browser/
+/HyperFrames/motor/producao/
+/HyperFrames/saidas/*
+!/HyperFrames/saidas/croc-v2.mp4
+!/HyperFrames/saidas/biblia-elenco.html
+!/HyperFrames/saidas/estudo-caio.jpg
+!/HyperFrames/saidas/estudo-lia.jpg
+!/HyperFrames/saidas/comparacao-traco.jpg
+.claude/settings.local.json
+.env*
+*.log

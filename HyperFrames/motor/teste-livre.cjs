@@ -1,0 +1,14 @@
+const ler=require('./motor/leitura.cjs'),assert=require('node:assert/strict'),fs=require('fs');
+process.chdir(__dirname);
+const estrela=ler(fs.readFileSync('historias/estrela.txt','utf8'));
+assert.deepEqual(estrela.cenas.map(x=>x.acao),['encontrar','soprar','subir','piscar','iluminar']);
+assert.equal(estrela.avisos.length,0);
+const parque=ler(fs.readFileSync('historias/parque.txt','utf8'));
+assert.equal(parque.elenco.Lia.bone,false);assert.equal(parque.elenco.Bento.oculos,true);
+assert.equal(parque.elenco.Lia.cabelo,'ruivo');assert.equal(parque.elenco.Bento.cor,'verde');
+assert.equal(parque.cenas[1].local,'parque');
+const manual=ler('[ator=Lucas;local=parque;plano=geral;acao=pular;segundos=3] Agora!');
+assert.equal(manual.cenas[0].fala,'Agora!');assert.equal(manual.cenas[0].acao,'pular');
+assert.throws(()=>ler('[plano=inexistente] Teste.'));
+assert.equal(ler('Um trem apitou.').avisos.length,1);
+console.log('OK: texto livre, personagens, storyboard e avisos');
